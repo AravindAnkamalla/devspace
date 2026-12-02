@@ -119,9 +119,9 @@
       "highlights": [
         "Built an automated document assignment system supporting 190+ templates using configurable scopes and rules to assign dealership documents automatically instead of manually.",
         "Integrated and maintained Finix payment workflows, including payment instruments, payment processing, dispute handling, and Finix v2 tokenization rolled out behind feature flags.",
-        "Expanded the platform for multi-state U.S. automotive operations—including Kentucky—by researching and implementing state-specific tax, title, registration, documentation, and F&I compliance logic.",
+        "Expanded the platform for multi-state U.S. automotive operations by researching and implementing state-specific tax, title, registration, documentation, and F&I compliance logic.",
         "Extended customer-facing workflows across prospect onboarding and the customer portal, including co-borrower access for shared financing accounts.",
-        "Contributed to dealership user management and RBAC technical designs covering Clerk Organizations, PermissionGroup, DealershipRole, and self-serve user management.",
+        "Contributed to dealership user management, covering PermissionGroup, DealershipRole, and self-serve user management.",
         "Delivered vehicle inventory and billing improvements, including inventory datagrids, expense sorting, alternative stock handling, duplicate vehicle key fixes, charge-off date tracking, and IRS Form 8300 international address support.",
         "Owned requirements analysis, PRDs/TDDs, GraphQL/Prisma schema changes, BullMQ background jobs, code reviews, debugging, and production releases."
       ],
