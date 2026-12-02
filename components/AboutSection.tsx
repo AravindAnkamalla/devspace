@@ -27,17 +27,17 @@ const AboutSection: React.FC<AboutSectionProps> = ({
         <div className="grid md:grid-cols-2 gap-12 items-start">
           <div>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">
-              I&apos;m a full-stack software engineer with 2+ years of experience
-              building and scaling SaaS products across web, mobile, and backend
-              services. I work with TypeScript, React, React Native, Node.js,
+              I&apos;m a full-stack engineer with 2+ years of experience
+              building production web, mobile, and backend systems for
+              automotive DMS and B2B healthcare benefits SaaS platforms. I work
+              primarily in TypeScript, React, React Native, Next.js, Node.js,
               GraphQL, PostgreSQL, Prisma, and AWS.
             </p>
             <p className="text-lg text-gray-700 leading-relaxed mb-8">
-              My recent work includes payment integrations with Finix,
-              automotive dealership workflows, InsurTech platforms, API design,
-              database modeling, and AI-assisted agentic development. I care
-              about clean architecture, performance, and shipping maintainable
-              product features.
+              My work spans hands-on ownership of Finix and Stripe payment
+              flows, rule-based document automation, multi-state regulatory
+              compliance, and role-based access control, alongside agentic
+              workflows and AI automation.
             </p>
 
             <div className="flex flex-wrap gap-4">

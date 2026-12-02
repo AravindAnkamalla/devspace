@@ -22,8 +22,8 @@ export interface Project {
   description: string;
   techStacks: string[];
   image: string;
-  githubLink: string;
-  liveLink: string;
+  githubLink?: string;
+  liveLink?: string;
   linkedinLink?: string;
 }
 

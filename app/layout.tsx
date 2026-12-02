@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Aravind Ankamalla | Software Engineer",
   description:
-    "Full-stack Software Engineer with 2+ years of experience building SaaS products across web, mobile, and backend services.",
+    "Full-stack engineer with 2+ years of experience building production web, mobile, and backend systems for automotive DMS and B2B healthcare benefits SaaS platforms.",
 };
 
 export default function RootLayout({

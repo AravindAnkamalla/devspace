@@ -5,7 +5,7 @@
     "email": "ankamallaaravind97@gmail.com",
     "image": "/aravind profile.jpg",
     "headline": "Software Engineer | Full-Stack Developer",
-    "bio": "Full-stack Software Engineer with 2+ years of experience building and scaling SaaS products across web, mobile, and backend services. Skilled in TypeScript, React, React Native, Node.js, GraphQL, PostgreSQL, Prisma, and AWS. Experienced in payment integrations, automotive dealership workflows, InsurTech platforms, API design, database modeling, and AI-assisted (agentic) development.",
+    "bio": "Full-stack engineer with 2+ years of experience building production web, mobile, and backend systems for automotive DMS and B2B healthcare benefits SaaS platforms. Works primarily in TypeScript, React, React Native, Next.js, Node.js, GraphQL, PostgreSQL, Prisma, and AWS, with hands-on ownership of Finix and Stripe payment flows, rule-based document automation, multi-state regulatory compliance, and role-based access control.",
     "skillsets": [
       "TypeScript",
       "React",
@@ -16,13 +16,14 @@
       "PostgreSQL",
       "Prisma",
       "AWS",
-      "Finix"
+      "Finix",
+      "Stripe"
     ],
     "socialLinks": {
       "github": "https://github.com/AravindAnkamalla",
       "linkedin": "https://www.linkedin.com/in/aravind-ankamalla-245a9023b"
     },
-    "resumeUrl": "/Aravind_Ankamalla_Resume.pdf"
+    "resumeUrl": ""
   },
   "skillCategories": [
     {
@@ -31,6 +32,7 @@
         "TypeScript",
         "JavaScript",
         "Java",
+        "C",
         "SQL",
         "HTML",
         "CSS"
@@ -45,7 +47,9 @@
         "Tailwind CSS",
         "shadcn/ui",
         "Zustand",
-        "React Query"
+        "Redux",
+        "React Query",
+        "Apollo Client"
       ]
     },
     {
@@ -61,15 +65,44 @@
       ]
     },
     {
-      "name": "Data & Cloud",
+      "name": "Databases",
       "items": [
         "PostgreSQL",
         "MySQL",
-        "MongoDB",
-        "AWS",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Cloud & Tooling",
+      "items": [
+        "AWS (Lambda, AppSync, API Gateway, S3, RDS)",
         "SST",
+        "AWS CDK",
         "Docker",
-        "Finix"
+        "Nx",
+        "pnpm",
+        "Git",
+        "GitHub",
+        "Graphite",
+        "Linear",
+        "Postman",
+        "Vitest"
+      ]
+    },
+    {
+      "name": "Payments & Auth",
+      "items": [
+        "Finix (tokenization, payment instruments, disputes, processing)",
+        "Stripe",
+        "Clerk Organizations"
+      ]
+    },
+    {
+      "name": "AI & Automation",
+      "items": [
+        "Agentic workflows",
+        "Custom AI skill authoring",
+        "Bot automation"
       ]
     }
   ],
@@ -78,21 +111,23 @@
       "id": "leftlane",
       "image": "/leftlane.png",
       "title": "Software Engineer",
-      "company": "LeftLane Software Solutions · DMS",
+      "company": "LeftLane Software Solutions · Dealership Management System",
       "location": "",
       "startDate": "2025-08-01",
       "endDate": "2026-10-01",
-      "description": "Product-focused full-stack engineer building and scaling a Dealership Management System across web, mobile, and backend services.",
+      "description": "Full-stack engineer building and scaling a Dealership Management System across web, mobile, and backend services.",
       "highlights": [
-        "Developed end-to-end features across payments, customer portals, vehicle management, permissions, document automation, reporting, and dealership workflows.",
-        "Designed and integrated payment workflows including Finix tokenization, payment instruments, disputes, and payment processing.",
-        "Researched and implemented U.S. state-specific automotive, tax, title, registration, F&I, and compliance requirements.",
-        "Contributed to PRDs, TDDs, technical design, API development, database modeling, testing, code reviews, and production releases.",
-        "Leveraged agentic development workflows, including Grok bot automation and custom AI skill writing, to automate requirement analysis, research, and implementation."
+        "Built an automated document assignment system supporting 190+ templates using configurable scopes and rules to assign dealership documents automatically instead of manually.",
+        "Integrated and maintained Finix payment workflows, including payment instruments, payment processing, dispute handling, and Finix v2 tokenization rolled out behind feature flags.",
+        "Expanded the platform for multi-state U.S. automotive operations—including Kentucky—by researching and implementing state-specific tax, title, registration, documentation, and F&I compliance logic.",
+        "Extended customer-facing workflows across prospect onboarding and the customer portal, including co-borrower access for shared financing accounts.",
+        "Contributed to dealership user management and RBAC technical designs covering Clerk Organizations, PermissionGroup, DealershipRole, and self-serve user management.",
+        "Delivered vehicle inventory and billing improvements, including inventory datagrids, expense sorting, alternative stock handling, duplicate vehicle key fixes, charge-off date tracking, and IRS Form 8300 international address support.",
+        "Owned requirements analysis, PRDs/TDDs, GraphQL/Prisma schema changes, BullMQ background jobs, code reviews, debugging, and production releases."
       ],
       "techStacks": [
         "TypeScript",
-        "React",
+        "React.js",
         "React Native",
         "Node.js",
         "GraphQL",
@@ -101,6 +136,7 @@
         "RedwoodJS",
         "BullMQ",
         "AWS",
+        "Tailwind CSS",
         "Finix"
       ]
     },
@@ -108,35 +144,50 @@
       "id": "berrybox",
       "image": "/berrybox.png",
       "title": "Software Development Engineer I",
-      "company": "BerryBox Benefits · InsurTech SaaS",
+      "company": "BerryBox Benefits · B2B Healthcare Benefits Platform",
       "location": "",
       "startDate": "2024-06-01",
       "endDate": "2025-05-01",
-      "description": "Built and maintained backend services, GraphQL APIs, and admin workflows for an InsurTech SaaS platform.",
+      "description": "Built and maintained backend services, GraphQL APIs, mobile workflows, and admin dashboards for a B2B healthcare benefits SaaS platform.",
       "highlights": [
-        "Developed and maintained scalable backend services using AWS Lambda and AppSync to support real-time application features.",
-        "Built GraphQL APIs with AWS AppSync and Prisma ORM for type-safe communication between frontend and backend.",
-        "Integrated Order Management, Wallet Management, and Plan Subscription services with the mobile frontend for real-time updates.",
-        "Optimized Prisma queries in the Wallet system, reducing execution time by 50% (from 30s to 15s).",
-        "Created SQL scripts to track login activity, active sessions, and usage reports across BerryBox clients.",
-        "Integrated 10+ third-party APIs across Node.js, AWS, and React Native.",
-        "Diagnosed and resolved 30+ production issues, increasing system stability and accelerating sprint delivery.",
-        "Implemented employee, organization, and vendor onboarding workflows in the admin dashboard using Next.js, Zustand, Tailwind CSS, and shadcn/ui."
+        "Built and maintained Node.js/TypeScript backend services and GraphQL APIs on AWS Lambda, AppSync, API Gateway, Prisma, and PostgreSQL (RDS) within an Nx monorepo.",
+        "Developed order management, wallet, and plan subscription workflows in the employee-facing React Native mobile app using TypeScript, React Query, and Redux.",
+        "Built employee, corporate organization, and healthcare vendor onboarding flows in the internal admin dashboard using Next.js, Zustand, Tailwind CSS, and shadcn/ui.",
+        "Cut Prisma query execution time in the Wallet service by 50% (from 30s to 15s) through query refactoring, and wrote SQL reporting scripts tracking login activity, active sessions, and client usage.",
+        "Integrated Stripe payment workflows and 30+ third-party healthcare and insurance APIs across backend services and mobile clients.",
+        "Investigated and resolved 30+ production issues across frontend, backend, API integrations, and database layers."
       ],
       "techStacks": [
         "TypeScript",
-        "Node.js",
         "React Native",
         "Next.js",
+        "Node.js",
         "GraphQL",
-        "AWS Lambda",
-        "AWS AppSync",
+        "PostgreSQL",
         "Prisma",
-        "PostgreSQL"
+        "AWS",
+        "SST",
+        "AWS CDK",
+        "Nx",
+        "Stripe"
       ]
     }
   ],
   "projects": [
+    {
+      "id": "govcon-sentinel",
+      "title": "GovCon Sentinel",
+      "description": "Federal procurement intelligence and alerting platform for GovCon attorneys, compliance teams, and government contractors. Aggregates filings from SAM.gov, FPDS, USAspending, and the GAO bid protest docket, delivers matched alert pipelines, and provides an AI-powered RFP risk scanner for risky clauses, unusual indemnification terms, and FAR/DFARS compliance traps.",
+      "techStacks": [
+        "SAM.gov & FPDS",
+        "USAspending & GAO",
+        "Alert Pipelines",
+        "AI RFP Risk Scanner",
+        "FAR/DFARS"
+      ],
+      "image": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?fm=jpg&q=60&w=1600",
+      "liveLink": "https://govconsentinel.tech"
+    },
     {
       "id": "devspace",
       "title": "Aravind Devspace",
