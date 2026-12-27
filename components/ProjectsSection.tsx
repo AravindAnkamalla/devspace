@@ -10,7 +10,6 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Github, ExternalLink } from "lucide-react";
 import { Project } from "@/types";
-import { openInNewTab } from "@/lib/utils";
 
 interface ProjectsSectionProps {
   projects: Project[];
@@ -43,7 +42,7 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
                   alt={project.title}
                   className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-300"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 <div className="absolute bottom-4 left-4 right-4 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
                   <div className="flex space-x-2">
                     {project.githubLink && (
@@ -51,10 +50,16 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
                         size="sm"
                         variant="secondary"
                         className="bg-white/90 hover:bg-white"
-                        onClick={() => openInNewTab(project.githubLink)}
+                        asChild
                       >
-                        <Github className="w-4 h-4 mr-1" />
-                        Code
+                        <a
+                          href={project.githubLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <Github className="w-4 h-4 mr-1" />
+                          Code
+                        </a>
                       </Button>
                     )}
                     {project.liveLink && (
@@ -62,10 +67,16 @@ const ProjectsSection: React.FC<ProjectsSectionProps> = ({ projects }) => {
                         size="sm"
                         variant="secondary"
                         className="bg-white/90 hover:bg-white"
-                        onClick={() => openInNewTab(project.liveLink)}
+                        asChild
                       >
-                        <ExternalLink className="w-4 h-4 mr-1" />
-                        Live
+                        <a
+                          href={project.liveLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <ExternalLink className="w-4 h-4 mr-1" />
+                          Live
+                        </a>
                       </Button>
                     )}
                   </div>

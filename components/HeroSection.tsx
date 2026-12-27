@@ -4,7 +4,7 @@ import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Github, Mail } from 'lucide-react';
 import { User } from '@/types'; 
-import { openInNewTab, openMailClient } from '@/lib/utils';
+import { openMailClient } from '@/lib/utils';
 
 interface HeroSectionProps {
   user: User;
@@ -53,10 +53,18 @@ const HeroSection: React.FC<HeroSectionProps> = ({ user }) => {
               <Mail className="w-5 h-5 mr-2" />
               Get In Touch
             </Button>
-            <Button variant="outline" size="lg" onClick={()=>{openInNewTab(user.socialLinks?.github)}}>
-              <Github className="w-5 h-5 mr-2" />
-              View Work
-            </Button>
+            {user.socialLinks?.github && (
+              <Button variant="outline" size="lg" asChild>
+                <a
+                  href={user.socialLinks.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Github className="w-5 h-5 mr-2" />
+                  View Work
+                </a>
+              </Button>
+            )}
           </div>
         </div>
       </div>

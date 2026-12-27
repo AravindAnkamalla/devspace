@@ -3,7 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Github, Linkedin, Mail, Code } from "lucide-react";
 import { SkillCategory, User } from "@/types";
-import { openInNewTab, openMailClient } from "@/lib/utils";
+import { openMailClient } from "@/lib/utils";
 
 interface AboutSectionProps {
   user: User;
@@ -41,22 +41,30 @@ const AboutSection: React.FC<AboutSectionProps> = ({
             </p>
 
             <div className="flex flex-wrap gap-4">
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => openInNewTab(user.socialLinks?.github)}
-              >
-                <Github className="w-4 h-4 mr-2" />
-                GitHub
-              </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => openInNewTab(user.socialLinks?.linkedin)}
-              >
-                <Linkedin className="w-4 h-4 mr-2" />
-                LinkedIn
-              </Button>
+              {user.socialLinks?.github && (
+                <Button variant="outline" size="sm" asChild>
+                  <a
+                    href={user.socialLinks.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <Github className="w-4 h-4 mr-2" />
+                    GitHub
+                  </a>
+                </Button>
+              )}
+              {user.socialLinks?.linkedin && (
+                <Button variant="outline" size="sm" asChild>
+                  <a
+                    href={user.socialLinks.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <Linkedin className="w-4 h-4 mr-2" />
+                    LinkedIn
+                  </a>
+                </Button>
+              )}
               <Button
                 variant="outline"
                 size="sm"
